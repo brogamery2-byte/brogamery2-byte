@@ -1,258 +1,135 @@
-Hey, I’m Boris :D
+# Hey, I'm Boris :)
 
-Young Software Engineer | Builder | Minecraft Modder | Game Developer
+I'm a young software engineer who loves Minecraft modding and game development. Mostly, I take random ideas and keep poking at them until they turn into real projects.
 
-I’m a young developer who loves taking random ideas and somehow turning them into actual projects :)
+I mess around with all kinds of things: software, games, iOS, automation, the web. If an idea makes me think *"wait, could I actually build that?"*, I usually end up finding out. The answer is more often yes than no.
 
-I like experimenting with software, game development, Minecraft modding, iOS, automation, web development, and basically anything that makes me think:
+---
 
-“Wait… can I actually build that?”
+## A bit about me
 
-Usually, the answer is yes :D
+- I like building things from scratch and figuring out how they work.
+- Minecraft modding and game development are what I'm most into.
+- I use AI as a tool when I'm developing, but I still want to understand the code myself.
+- My projects tend to start as passing thoughts and end up much bigger than I planned.
 
-⸻
+---
 
-About Me
+## What I'm working on
 
-* I like building things from scratch
-* I enjoy figuring out how things work
-* I’m really interested in Minecraft modding and game development
-* I like experimenting with unusual ideas
-* I use AI as a development tool, but I also like understanding the code myself
-* I tend to turn random thoughts into projects :)
-* Sometimes those projects become way bigger than I originally planned ._.
+### Alloy
 
-⸻
+Modded Minecraft is powerful, but managing it can be a hassle. Alloy is my big idea for an ecosystem that makes it easier.
 
-What I’m Working On
+Some of what I'm thinking about:
 
-Alloy
+- Forge and Fabric compatibility
+- Mod management, including live config editing and refreshing mods while the game is running
+- Modrinth and CurseForge integration
+- Better crash reports and in-game logs
+- Server monitoring from your phone, and administration from the browser
+- Tools for making your own mods and add-ons
+- Cloud infrastructure and community extensions
 
-A big idea for a Minecraft ecosystem designed to make modded Minecraft easier to manage.
+The goal is simple: modding should feel a lot less painful.
 
-Some of the things I’m thinking about:
+Website: coming eventually.
 
-* Forge and Fabric compatibility
-* Mod management
-* Live configuration editing
-* Refreshing mods while Minecraft is running
-* Modrinth and CurseForge integration
-* Better crash reports
-* In-game logs
-* Mobile server monitoring
-* Browser-based server administration
-* Built-in mod and add-on creation
-* Cloud infrastructure
-* Community extensions
+### CrashLens
 
-Basically, I want Minecraft modding to feel a lot less painful :)
+A developer tool that turns crash logs into something you can actually read.
 
-Website: Coming eventually… ;)
+Instead of staring at this:
 
-⸻
-
-CrashLens
-
-A developer tool designed to make crash logs actually understandable.
-
-Instead of this:
-
+```
 java.lang.NullPointerException
-at some.random.package.SomeClass
-at another.random.package.SomeOtherClass
-at ...
+    at some.random.package.SomeClass
+    at another.random.package.SomeOtherClass
+    ...
+```
 
-You could get something more like:
+you'd get something closer to this:
 
-Crash detected :(
+```
+Crash detected.
+
 Cause:
-A mod attempted to access something that doesn't exist.
+A mod tried to access something that doesn't exist.
+
 Most likely responsible:
 SomeMod
+
 What you can try:
 1. Update SomeMod
 2. Check its dependencies
 3. Test without the mod
+```
 
-The idea is to make debugging feel less like deciphering ancient runes :D
+Debugging shouldn't feel like decoding ancient runes.
 
-⸻
+### Apple Music Discord
 
-Apple Music Discord
+A small project that shows what you're playing in Apple Music on your Discord profile through Rich Presence. It covers the current track, album info, and artwork, and the settings are configurable. If I'm listening to something, Discord might as well know about it.
 
-A small project that connects Apple Music playback with Discord Rich Presence.
+---
 
-It can include things like:
+## Game development
 
-* Currently playing music
-* Track information
-* Album information
-* Album artwork
-* Discord Rich Presence
-* Configurable settings
+I love experimenting with game ideas, especially the weird ones. Lately I've been drawn to:
 
-Because if I’m listening to something, Discord should probably know about it :P
+- Multiplayer and survival mechanics
+- PvE and PvP
+- Parkour and zombies
+- Resource gathering and crafting
+- Missions, custom HUDs, and lore
+- Procedural systems and experimental graphics
+- An unnecessary amount of detail
 
-⸻
+It usually goes like this. First I think, *"this would be cool."* Three hours later I'm wondering why I'm designing an entire game engine for it.
 
-Game Development
+---
 
-I enjoy experimenting with game development and creating weird game ideas :)
+## Tools and technologies
 
-Some things I’m interested in:
+**Languages:** Python, Lua(Luau), Java, JavaScript, TypeScript, HTML, CSS
 
-* Multiplayer systems
-* Survival mechanics
-* PvE and PvP
-* Parkour
-* Zombies
-* Resource gathering
-* Crafting
-* Mission systems
-* Custom HUDs
-* Game lore
-* Procedural systems
-* Experimental graphics
-* Completely unnecessary amounts of detail
+**Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Blender, Cloudflare, Minecraft, Roblox
 
-Sometimes I start with:
+I'm always picking up something new, so this list will keep growing.
 
-“This would be cool.”
+---
 
-And then three hours later:
+## How I like to learn
 
-“Why am I designing an entire game engine for this?” 
+I don't just want to know *how* something works. I want to know *why* it works. Then I like to take it apart, change it, and see what happens.
 
-⸻
+Sometimes that means breaking things, and honestly, that's part of learning. The usual story is that it worked before I touched it, I touched it, and now it doesn't work. Then I figure out why and fix it.
 
-Technologies I Like
+---
 
-Languages
-
-Python
-Java
-JavaScript
-TypeScript
-HTML
-CSS
-
-Tools
-
-Git
-GitHub
-VS Code
-IntelliJ IDEA
-Blender
-Cloudflare
-Minecraft
-Roblox
-
-I’m always learning something new, so this list will probably get longer :D
-
-⸻
-
-Currently Experimenting With
-
-Minecraft modding
-       |
-       v
-Game development
-       |
-       v
-iOS experimentation
-       |
-       v
-Developer tools
-       |
-       v
-AI-assisted development
-       |
-       v
-Graphics and rendering
-       |
-       v
-Web development
-       |
-       v
-"Wait, what happens if I do this?"
-       |
-       v
-:D
-
-⸻
-
-My Development Philosophy
-
-I don’t just want to know how something works.
-
-I want to know why it works.
-
-Then I want to take it apart, modify it, and see what happens :)
-
-Breaking something is sometimes part of learning.
-
-Of course…
-
-It worked before I touched it.
-I touched it.
-It doesn't work anymore.
-._.
-
-Then I figure out why and fix it :D
-
-⸻
-
-GitHub Stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=brogamery2-byte&show_icons=true&theme=transparent&hide_border=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brogamery2-byte&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
-⸻
+---
 
-Random Facts
+## What's next?
 
-I like building things      :)
-I like breaking things      :D
-I like fixing things        >:)
-I like learning things      :3
-I like weird ideas          :P
-I like making projects      ;)
-I probably have too many    ._.
+Honestly, I have no idea. Probably another project, probably something to do with Minecraft, and probably something I thought of at 2 AM. That's half the fun.
 
-⸻
+---
 
-What’s Next?
+## Find me
 
-Honestly?
-
-I have no idea :D
-
-Probably another project.
-
-Probably something involving Minecraft.
-
-Probably something completely unnecessary.
-
-And probably something I randomly thought of at 2 AM.
-
-That’s part of the fun :)
-
-⸻
-
-Find Me!
-
-Portfolio: blums.bortop.workers.dev ;)
-
-⸻
+Portfolio: [blums.bortop.workers.dev](https://blums.bortop.workers.dev)
 
 <div align="center">
 
-Thanks for stopping by :D
+Thanks for stopping by :)
 
-Keep building. Keep experimenting. Keep breaking things.
-
-:) :D ;) :3 >:D :P ._.
+Keep building, keep experimenting, and don't be afraid to break things.
 
 </div>
